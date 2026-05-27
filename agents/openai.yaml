@@ -1,0 +1,4 @@
+interface:
+  display_name: "Development Tracker"
+  short_description: "Track AI-agent development history"
+  default_prompt: "Use $development-tracker to record completed agent work and decisions in this project."
