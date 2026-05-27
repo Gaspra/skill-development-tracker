@@ -29,11 +29,25 @@ agent/
     records/
 ```
 
-Initialize `TRACKER.md`, the first section of the tracker file should be a table of agents (their codenames and roles). The second section should be a chronological list of completed tasks.
+Initialize `TRACKER.md` with two sections:
+
+```markdown
+# Development Tracker
+
+## Agents
+
+| Codename | Role | Notes |
+| --- | --- | --- |
+| green-river-ember | developer | Focused on frontend implementation and UI fixes. |
+
+## Completed Tasks
+```
+
+Use `Notes` to record stable context about the agent that helps future agents interpret history, such as recurring responsibilities, known focus areas, handoff context, or user-assigned identity. Keep notes concise and update them only when the agent's durable context changes.
 
 ## End of Task
 
-When the task is complete, create exactly one record file and prepend exactly one entry to `TRACKER.md` chronological list of completed tasks. If the agent is new, they need to add their information to the agent table section.
+When the task is complete, create exactly one record file and prepend exactly one entry to the `TRACKER.md` completed tasks list, with newest work first. If the agent is new, add their information to the agent table section.
 
 Use the prompt start timestamp for the filename when available:
 
@@ -76,7 +90,7 @@ If no meaningful decisions were made, write `- None beyond following the request
 
 ## Tracker Format
 
-Keep `TRACKER.md` lightweight and append-free by prepending new entries in the chronological list of completed tasks.
+Keep `TRACKER.md` lightweight by prepending new entries to the completed tasks list so the newest work appears first.
 
 Use one line per record:
 
