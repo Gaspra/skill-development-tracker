@@ -16,7 +16,7 @@ Use this skill to leave durable, scan-friendly context for future agents after c
    - Reuse the codename if the user assigns one.
    - Otherwise generate a unique, human-readable codename with three lowercase words joined by hyphens, such as `green-river-ember`.
    - Check existing tracker entries and record filenames before using a generated codename.
-5. Set the agent role from the user request when provided. If no role is provided, choose the most accurate role for the task, such as `product owner`, `developer`, `technical architect`, `document writer`, or `reviewer`.
+5. Set the agent role from the user request when provided. If no role is provided, choose the most accurate role for the task, such as (but not limited to) `product owner`, `developer`, `technical architect`, `document writer`, or `reviewer`.
 
 ## First Use in a Project
 
@@ -29,16 +29,16 @@ agent/
     records/
 ```
 
-Initialize `TRACKER.md` with a short title and keep newest entries at the top.
+Initialize `TRACKER.md`, the first section of the tracker file should be a table of agents (their codenames and roles). The second section should be a chronological list of completed tasks.
 
 ## End of Task
 
-When the task is complete, create exactly one record file and prepend exactly one entry to `TRACKER.md`.
+When the task is complete, create exactly one record file and prepend exactly one entry to `TRACKER.md` chronological list of completed tasks. If the agent is new, they need to add their information to the agent table section.
 
 Use the prompt start timestamp for the filename when available:
 
 ```text
-agent/development-tracker/records/YYYYMMDD-HHmmss-[agent-codename]-[short-title].md
+agent/development-tracker/records/YYYYMMDD-HHmm-[agent-codename]-[short-title].md
 ```
 
 Filename rules:
@@ -76,12 +76,12 @@ If no meaningful decisions were made, write `- None beyond following the request
 
 ## Tracker Format
 
-Keep `TRACKER.md` lightweight and append-free by prepending new entries below the title or introductory note.
+Keep `TRACKER.md` lightweight and append-free by prepending new entries in the chronological list of completed tasks.
 
 Use one line per record:
 
 ```markdown
-- `agent/development-tracker/records/YYYYMMDD-HHmmss-codename-title.md` | codename | role | short title | one-line context summary
+- `agent/development-tracker/records/YYYYMMDD-HHmm-[agent-codename]-[short-title].md` | codename | role | short title | one-line context summary
 ```
 
 The tracker is an index, not the full history. Keep each summary short enough that future agents can quickly decide which record files to open.
